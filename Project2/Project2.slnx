@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="Project2/Project2.vcxproj" />
+<!-- Дополнено для задания 8 -->
 </Solution>
